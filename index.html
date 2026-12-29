@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Osiris Store | Celulares, pantallas y scooters eléctricos a crédito en todo México</title>
+<meta name="description" content="Estrena celulares, televisiones de 55″ y scooters eléctricos a crédito con Osiris Store. Solo INE, sin tarjeta de crédito y hasta 24 meses para pagar.">
+<meta name="theme-color" content="#0B0906">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Osiris Store">
+<meta property="og:title" content="Osiris Store | Estrena a crédito con solo tu INE">
+<meta property="og:description" content="Celulares, televisiones de 55″ y scooters eléctricos a crédito. Sin tarjeta de crédito, hasta 24 meses para pagar, en todo México.">
+<meta property="og:image" content="assets/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Osiris Store | Estrena a crédito con solo tu INE">
+<meta name="twitter:description" content="Celulares, pantallas de 55″ y scooters eléctricos a crédito. Solo INE, sin tarjeta de crédito.">
+<meta name="twitter:image" content="assets/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<script>
+/* Activa el modo JS y bloquea el scroll solo mientras carga (el cargador lo libera siempre) */
+(function(){var d=document.documentElement;d.className=d.className.replace('no-js','js')+' is-loading';})();
+</script>
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Osiris Store",
+  "description": "Venta de celulares, televisiones de 55 pulgadas y scooters eléctricos a crédito en todo México. Solo INE, sin tarjeta de crédito y hasta 24 meses para pagar.",
+  "areaServed": "MX",
+  "telephone": "+52 222 107 1555",
+  "image": "assets/logo.png",
+  "logo": "assets/logo.png",
+  "sameAs": ["https://wa.me/c/5212221071555"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"¿Qué necesito para sacar mi crédito?","acceptedAnswer":{"@type":"Answer","text":"Solo tu INE. Ese es el único requisito."} },
+    {"@type":"Question","name":"¿Necesito tarjeta de crédito?","acceptedAnswer":{"@type":"Answer","text":"No. Nuestro crédito es con enganche y sin tarjeta de crédito."} },
+    {"@type":"Question","name":"¿En cuánto tiempo puedo pagar?","acceptedAnswer":{"@type":"Answer","text":"Tienes hasta 24 meses para pagar."} },
+    {"@type":"Question","name":"¿Atienden en toda la República?","acceptedAnswer":{"@type":"Answer","text":"Sí, vendemos a nivel nacional."} },
+    {"@type":"Question","name":"¿Qué productos manejan?","acceptedAnswer":{"@type":"Answer","text":"Teléfonos celulares, televisiones de 55 pulgadas y scooters eléctricos. Mira más en nuestro catálogo de WhatsApp."} },
+    {"@type":"Question","name":"¿Cuánto es el enganche y cuánto pagaría?","acceptedAnswer":{"@type":"Answer","text":"Depende del equipo que elijas. Escríbenos por WhatsApp y te armamos tu plan."} },
+    {"@type":"Question","name":"¿Hasta qué hora me atienden?","acceptedAnswer":{"@type":"Answer","text":"Estamos en línea las 24 horas."} }
+  ]
+}
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- ============ CARGADOR: Puertas de la bóveda ============ -->
+<div class="loader" id="loader" role="status" aria-live="polite" aria-label="Cargando Osiris Store">
+  <div class="loader__door loader__door--l"></div>
+  <div class="loader__door loader__door--r"></div>
+  <div class="loader__core">
+    <svg class="loader__seal" viewBox="0 0 160 160" aria-hidden="true">
+      <polygon class="l-hex" points="80,16 135,48 135,112 80,144 25,112 25,48" fill="none" stroke="#C9A13B" stroke-width="2.2" stroke-linejoin="round" pathLength="1"/>
+      <polygon points="80,30 123,55 123,105 80,130 37,105 37,55" fill="none" stroke="rgba(201,161,59,.3)" stroke-width="1"/>
+      <path class="l-eye" d="M42 80C58 58 102 58 118 80C102 102 58 102 42 80Z" fill="rgba(201,161,59,0)" stroke="#E3BE5A" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M46 66C64 46 96 46 114 66" fill="none" stroke="#C9A13B" stroke-width="2.4" stroke-linecap="round"/>
+      <g class="l-iris"><circle cx="80" cy="80" r="13" fill="#C9A13B"/><circle cx="80" cy="80" r="5.5" fill="#0B0906"/></g>
+    </svg>
+    <p class="loader__brand">OSIRIS STORE</p>
+    <p class="loader__count"><span id="loaderNum">000</span><small>%</small></p>
+    <div class="loader__bar"><i id="loaderBar"></i></div>
+    <p class="loader__msg">Abriendo la bóveda…</p>
+  </div>
+</div>
+<script>
+/* Cargador: contador, apertura de puertas y retirada garantizada (≤ 2.4 s) */
+(function(){
+  var d=document.documentElement,L=document.getElementById('loader');
+  if(!L)return;
+  L.classList.add('loader-js');
+  var red=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var num=document.getElementById('loaderNum'),bar=document.getElementById('loaderBar');
+  var T=red?400:1800,t0=Date.now(),raf;
+  function pad(n){return ('00'+n).slice(-3);}
+  function tick(){
+    var p=Math.min((Date.now()-t0)/T,1);
+    var v=Math.round(100*p);
+    num.textContent=pad(v);bar.style.transform='scaleX('+p+')';
+    if(p<1)raf=requestAnimationFrame(tick);
+  }
+  tick();
+  setTimeout(function(){
+    num.textContent='100';bar.style.transform='scaleX(1)';
+    d.classList.add('loaded');L.classList.add('open');
+    try{document.dispatchEvent(new Event('osiris:ready'));}catch(e){}
+  },T);
+  setTimeout(function(){
+    L.style.display='none';d.classList.remove('is-loading');
+    if(raf)cancelAnimationFrame(raf);
+  },red?650:2350);
+})();
+</script>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="prog" aria-hidden="true"></div>
+
+<!-- ============ ENCABEZADO ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr__in container">
+    <a class="brand" href="#inicio" aria-label="Osiris Store, ir al inicio">
+      <span class="brand__badge"><img src="assets/logo.png" alt="Escudo de Osiris Store" width="323" height="323"></span>
+      <span class="brand__name oro">OSIRIS STORE</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#bobeda">Productos</a>
+      <a href="#como">Cómo funciona</a>
+      <a href="#requisitos">Requisitos</a>
+      <a href="#ritmo">Tu ritmo</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <a class="btn btn--oro btn--sm hdr__cta magnetic" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, quiero mi crédito. Tengo mi INE listo." target="_blank" rel="noopener"><span>Quiero mi crédito</span></a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__nav" aria-label="Menú móvil">
+    <a href="#bobeda" style="--i:0">Productos</a>
+    <a href="#como" style="--i:1">Cómo funciona</a>
+    <a href="#requisitos" style="--i:2">Requisitos</a>
+    <a href="#ritmo" style="--i:3">Tu ritmo</a>
+    <a href="#faq" style="--i:4">Preguntas</a>
+    <a href="#contacto" style="--i:5">Contacto</a>
+  </nav>
+  <a class="btn btn--oro btn--lg menu__cta" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, quiero mi crédito. Tengo mi INE listo." target="_blank" rel="noopener"><span>Quiero mi crédito</span></a>
+</div>
+
+<nav class="dots" aria-label="Secciones de la página">
+  <a href="#inicio" data-dot="inicio"><b>01</b><span>Inicio</span></a>
+  <a href="#pacto" data-dot="pacto"><b>02</b><span>El pacto</span></a>
+  <a href="#bobeda" data-dot="bobeda"><b>03</b><span>La bóveda</span></a>
+  <a href="#momento" data-dot="momento"><b>04</b><span>El momento</span></a>
+  <a href="#como" data-dot="como"><b>05</b><span>Tu camino</span></a>
+  <a href="#requisitos" data-dot="requisitos"><b>06</b><span>Tu llave</span></a>
+  <a href="#ritmo" data-dot="ritmo"><b>07</b><span>Tu ritmo</span></a>
+  <a href="#osiris" data-dot="osiris"><b>08</b><span>Por qué Osiris</span></a>
+  <a href="#faq" data-dot="faq"><b>09</b><span>Dudas</span></a>
+  <a href="#contacto" data-dot="contacto"><b>10</b><span>Tu turno</span></a>
+</nav>
+
+<main id="contenido">
+
+<!-- ============ S1 · HERO · EL SELLO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1" data-spot data-scrub="pass">
+  <canvas class="hero__dust" aria-hidden="true"></canvas>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow eyebrow--live" data-intro style="--d:1"><span class="pulse"></span>Crédito sin tarjeta · Todo México</p>
+      <h1 id="h1">
+        <span class="ln"><span>Estrena tu próximo</span></span>
+        <span class="ln"><span class="rot"><span class="oro on">celular</span><span class="oro" aria-hidden="true">televisor</span><span class="oro" aria-hidden="true">scooter</span></span></span>
+        <span class="ln"><span>con solo tu INE.</span></span>
+      </h1>
+      <p class="lead" data-intro style="--d:4">Celulares, pantallas de 55″ y scooters eléctricos a crédito. Das tu enganche, eliges hasta 24 meses para pagar y lo estrenas. Sin tarjeta de crédito, en todo México.</p>
+      <div class="hero__cta" data-intro style="--d:5">
+        <a class="btn btn--oro btn--lg magnetic" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, estoy listo: quiero mi crédito. Tengo mi INE." target="_blank" rel="noopener"><span>Estoy listo, quiero mi crédito</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn btn--ghost btn--lg" href="#bobeda"><span>Ver qué puedo estrenar</span></a>
+      </div>
+      <ul class="chips" data-intro style="--d:6">
+        <li>Solo INE</li><li>Hasta 24 meses</li><li>Sin tarjeta de crédito</li><li><span class="pulse pulse--sm"></span>En línea 24 hrs</li>
+      </ul>
+    </div>
+
+    <div class="hero__seal">
+      <div class="seal-wrap" data-intro style="--d:0">
+        <div class="seal__rays" aria-hidden="true"></div>
+        <div class="seal__rays seal__rays--b" aria-hidden="true"></div>
+        <svg class="seal" id="seal" viewBox="0 0 400 400" role="img" aria-label="Sello de Osiris Store: Ojo de Horus dentro de un hexágono dorado con alas">
+          <defs>
+            <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8F6B1D"/><stop offset=".4" stop-color="#FBF0C9"/><stop offset=".7" stop-color="#C9A13B"/><stop offset="1" stop-color="#7A5A14"/></linearGradient>
+            <radialGradient id="irisg" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#FBF0C9"/><stop offset=".55" stop-color="#C9A13B"/><stop offset="1" stop-color="#7A5A14"/></radialGradient>
+            <linearGradient id="scang" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3BE5A" stop-opacity="0"/><stop offset=".5" stop-color="#FBF0C9" stop-opacity=".55"/><stop offset="1" stop-color="#E3BE5A" stop-opacity="0"/></linearGradient>
+            <clipPath id="hexclip"><polygon points="200,100 287,150 287,250 200,300 113,250 113,150"/></clipPath>
+          </defs>
+          <g class="ring ring--3"><circle cx="200" cy="200" r="192" fill="none" stroke="#C9A13B" stroke-width="10" stroke-dasharray="1 7" opacity=".5"/></g>
+          <g class="ring ring--2"><circle class="draw" cx="200" cy="200" r="178" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-dasharray="200 79.6"/></g>
+          <g class="ring ring--1"><circle cx="200" cy="200" r="164" fill="none" stroke="#E3BE5A" stroke-width="1.6" stroke-dasharray="2 10" stroke-linecap="round" opacity=".8"/></g>
+          <g class="wings" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round">
+            <g class="wing wing--l"><path class="draw" pathLength="1" d="M108 176Q70 166 40 142"/><path class="draw" pathLength="1" d="M108 190Q66 184 42 164"/><path class="draw" pathLength="1" d="M108 204Q70 202 50 188"/><path class="draw" pathLength="1" d="M108 218Q76 222 60 212"/><path class="draw" pathLength="1" d="M108 232Q86 238 74 232"/></g>
+            <g class="wing wing--r" transform="translate(400 0) scale(-1 1)"><path class="draw" pathLength="1" d="M108 176Q70 166 40 142"/><path class="draw" pathLength="1" d="M108 190Q66 184 42 164"/><path class="draw" pathLength="1" d="M108 204Q70 202 50 188"/><path class="draw" pathLength="1" d="M108 218Q76 222 60 212"/><path class="draw" pathLength="1" d="M108 232Q86 238 74 232"/></g>
+          </g>
+          <polygon class="draw" pathLength="1" points="200,100 287,150 287,250 200,300 113,250 113,150" fill="rgba(11,9,6,.78)" stroke="url(#gold)" stroke-width="3.2" stroke-linejoin="round"/>
+          <polygon points="200,114 275,157 275,243 200,286 125,243 125,157" fill="none" stroke="rgba(201,161,59,.35)" stroke-width="1"/>
+          <g transform="translate(200 200) scale(.55) translate(-200 -200)">
+            <path class="draw" pathLength="1" d="M70 200C120 140 280 140 330 200C280 255 120 255 70 200Z" fill="rgba(201,161,59,.08)" stroke="url(#gold)" stroke-width="7" stroke-linejoin="round"/>
+            <g class="eye-open"><g class="iris"><circle cx="200" cy="200" r="34" fill="url(#irisg)"/><circle cx="200" cy="200" r="14" fill="#0B0906"/><circle cx="190" cy="190" r="5" fill="#FBF0C9" opacity=".9"/></g></g>
+            <path class="draw" pathLength="1" d="M80 170C130 110 270 110 320 170" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+            <path class="draw" pathLength="1" d="M200 252C198 292 214 318 240 312C262 306 258 282 240 284" fill="none" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+          </g>
+          <g clip-path="url(#hexclip)"><rect class="scan" x="110" y="90" width="180" height="36" fill="url(#scang)"/></g>
+        </svg>
+        <ul class="orbit" aria-hidden="true">
+          <li class="orbit__chip orbit__chip--1"><span>24 meses</span></li>
+          <li class="orbit__chip orbit__chip--2"><span>Solo INE</span></li>
+          <li class="orbit__chip orbit__chip--3"><span>Sin tarjeta</span></li>
+          <li class="orbit__chip orbit__chip--4"><span>Todo México</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <a class="hint" href="#pacto" data-intro style="--d:8" aria-label="Desliza para abrir la bóveda"><span class="hint__line"></span><span>Desliza para abrir la bóveda</span></a>
+</section>
+
+<!-- ============ S2 · CINTA JEROGLÍFICO DIGITAL ============ -->
+<div class="marq" aria-hidden="true">
+  <div class="marq__row marq__row--gold" data-marq="1">
+    <div class="marq__track">
+      <div class="marq__set"><span>ENGANCHE</span><i>✦</i><span>HASTA 24 MESES</span><i>✦</i><span>SOLO INE</span><i>✦</i><span>SIN TARJETA DE CRÉDITO</span><i>✦</i><span>VENTA EN TODO MÉXICO</span><i>✦</i><span>EN LÍNEA 24 HRS</span><i>✦</i></div>
+      <div class="marq__set"><span>ENGANCHE</span><i>✦</i><span>HASTA 24 MESES</span><i>✦</i><span>SOLO INE</span><i>✦</i><span>SIN TARJETA DE CRÉDITO</span><i>✦</i><span>VENTA EN TODO MÉXICO</span><i>✦</i><span>EN LÍNEA 24 HRS</span><i>✦</i></div>
+    </div>
+  </div>
+  <div class="marq__row marq__row--line" data-marq="-1">
+    <div class="marq__track">
+      <div class="marq__set"><span>OSIRIS STORE</span><i>·</i><span>CALIDAD</span><i>·</i><span>EXCLUSIVIDAD</span><i>·</i><span>TRADICIÓN</span><i>·</i><span>OSIRIS STORE</span><i>·</i><span>CALIDAD</span><i>·</i><span>EXCLUSIVIDAD</span><i>·</i><span>TRADICIÓN</span><i>·</i></div>
+      <div class="marq__set"><span>OSIRIS STORE</span><i>·</i><span>CALIDAD</span><i>·</i><span>EXCLUSIVIDAD</span><i>·</i><span>TRADICIÓN</span><i>·</i><span>OSIRIS STORE</span><i>·</i><span>CALIDAD</span><i>·</i><span>EXCLUSIVIDAD</span><i>·</i><span>TRADICIÓN</span><i>·</i></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ S3 · MANIFIESTO · EL PACTO OSIRIS ============ -->
+<section class="pacto sec" id="pacto" aria-labelledby="t-pacto" data-scrub="read" data-spot>
+  <div class="pacto__hex" aria-hidden="true" data-speed="-.08"></div>
+  <div class="pacto__hex pacto__hex--b" aria-hidden="true" data-speed=".12"></div>
+  <div class="container pacto__grid">
+    <div class="pacto__main">
+      <p class="eyebrow" data-reveal="up" id="t-pacto">01 — El pacto Osiris</p>
+      <p class="manifest" id="manifest" data-split>Lo valioso siempre se guardó bajo <b class="key">llave</b>. Nosotros te la entregamos. En Osiris Store creemos que estrenar tecnología de calidad no debería depender de una tarjeta de crédito. Tú eliges el equipo, das tu <b class="key">enganche</b> y tienes hasta <b class="key">24 meses</b> para pagarlo. Solo necesitas tu <b class="key">INE</b>.</p>
+    </div>
+    <ul class="stats">
+      <li class="stat" data-reveal="left" style="--d:1"><b class="stat__n oro"><span data-count data-to="24">24</span></b><span>meses máximo para pagar</span></li>
+      <li class="stat" data-reveal="left" style="--d:2"><b class="stat__n oro"><span data-count data-to="1">1</span></b><span>solo requisito: tu INE</span></li>
+      <li class="stat" data-reveal="left" style="--d:3"><b class="stat__n oro"><span data-count data-to="0">0</span></b><span>tarjetas de crédito necesarias</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ S4 · LA BÓVEDA · PRODUCTOS ============ -->
+<section class="bobeda sec" id="bobeda" aria-labelledby="t-bobeda" data-spot>
+  <div class="container bobeda__intro">
+    <p class="eyebrow" data-reveal="up">02 — La bóveda</p>
+    <h2 id="t-bobeda" data-reveal="up" style="--d:1">Tres tesoros. <span class="oro">Una sola llave.</span></h2>
+    <p class="lead" data-reveal="up" style="--d:2">Elige qué quieres estrenar. Del enganche a tus pagos, lo resolvemos contigo.</p>
+  </div>
+
+  <!-- Escritorio: escenario pegajoso -->
+  <div class="vault" id="vault" data-vault>
+    <div class="vault__stage container">
+      <div class="vault__left">
+        <p class="vnum" aria-hidden="true"><b id="vnum">01</b><span>/03</span></p>
+        <div class="vtexts">
+          <article class="vtext on" data-i="0">
+            <h3>Celulares</h3>
+            <p class="vtext__tag">Tu mundo entero, en la palma de tu mano.</p>
+            <p>Teléfonos celulares para trabajar, crear y no quedarte fuera de nada. Elige el tuyo y págalo a tu ritmo.</p>
+            <ul class="chips chips--sm"><li>Enganche + hasta 24 meses</li><li>Solo INE</li></ul>
+            <a class="btn btn--oro magnetic" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, quiero mi celular a crédito. Tengo mi INE." target="_blank" rel="noopener"><span>Quiero mi celular</span></a>
+          </article>
+          <article class="vtext" data-i="1">
+            <h3>Pantallas de 55″</h3>
+            <p class="vtext__tag">Tu sala, convertida en cine.</p>
+            <p>Televisiones de 55 pulgadas para vivir cada partido, serie y película como se merece. Estrénala con un plan a tu medida.</p>
+            <ul class="chips chips--sm"><li>Enganche + hasta 24 meses</li><li>Solo INE</li></ul>
+            <a class="btn btn--oro magnetic" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, quiero mi pantalla de 55 pulgadas a crédito. Tengo mi INE." target="_blank" rel="noopener"><span>Quiero mi pantalla</span></a>
+          </article>
+          <article class="vtext" data-i="2">
+            <h3>Scooter eléctrico</h3>
+            <p class="vtext__tag">Muévete por la ciudad sin gastar en gasolina.</p>
+            <p>Scooter eléctrico para tus trayectos de todos los días: ágil, moderno y sin gasolina. Con crédito, sin tarjeta.</p>
+            <ul class="chips chips--sm"><li>Enganche + hasta 24 meses</li><li>Solo INE</li></ul>
+            <a class="btn btn--oro magnetic" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, quiero mi scooter eléctrico a crédito. Tengo mi INE." target="_blank" rel="noopener"><span>Quiero mi scooter</span></a>
+          </article>
+        </div>
+        <div class="vrail" aria-hidden="true"><i class="vrail__fill"></i><span class="vrail__m" data-m="0"></span><span class="vrail__m" data-m="1"></span><span class="vrail__m" data-m="2"></span></div>
+      </div>
+      <div class="vault__right">
+        <div class="portal" id="portal" data-tilt="6">
+          <svg class="portal__ring" viewBox="0 0 400 460" aria-hidden="true" preserveAspectRatio="none"><path d="M10 450V200C10 90 100 10 200 10S390 90 390 200V450" fill="none" stroke="#C9A13B" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/></svg>
+          <div class="portal__arch">
+            <div class="fallback" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1"/></svg></div>
+            <div class="layer on" data-i="0"><img src="https://images.unsplash.com/photo-1592890288564-76628a30a657?auto=format&fit=crop&w=1400&q=75" data-alt="https://images.unsplash.com/photo-1523206489230-c012c64b2b48?auto=format&fit=crop&w=1400&q=75" alt="Persona sosteniendo un smartphone negro" width="1400" height="1600" loading="lazy" decoding="async" onerror="imgFail(this)"></div>
+            <div class="layer" data-i="1"><img src="https://images.unsplash.com/photo-1601944177325-f8867652837f?auto=format&fit=crop&w=1400&q=75" alt="Televisión de pantalla plana encendida sobre un mueble de madera" width="1400" height="1600" loading="lazy" decoding="async" onerror="imgFail(this)"></div>
+            <div class="layer" data-i="2"><img src="https://images.unsplash.com/photo-1565300480288-deb407e6ae15?auto=format&fit=crop&w=1400&q=75" data-alt="https://images.unsplash.com/photo-1762715085527-6871a5efe95c?auto=format&fit=crop&w=1400&q=75" alt="Scooters eléctricos estacionados junto a la calle" width="1400" height="1600" loading="lazy" decoding="async" onerror="imgFail(this)"></div>
+            <div class="portal__shade"></div>
+          </div>
+          <div class="vfloat vfloat--a" data-depth="18"><b>Solo INE</b><span>Tu único requisito</span></div>
+          <div class="vfloat vfloat--b" data-depth="-14"><b>Hasta 24 meses</b><span>Págalo a tu ritmo</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Móvil: tarjetas apiladas -->
+  <div class="vcards container">
+    <article class="vcard" data-reveal="up">
+      <div class="vcard__img"><div class="fallback" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1"/></svg></div><img src="https://images.unsplash.com/photo-1592890288564-76628a30a657?auto=format&fit=crop&w=900&q=75" data-alt="https://images.unsplash.com/photo-1523206489230-c012c64b2b48?auto=format&fit=crop&w=900&q=75" alt="Persona sosteniendo un smartphone negro" width="900" height="1125" loading="lazy" decoding="async" onerror="imgFail(this)" style="object-position:50% 40%"></div>
+      <div class="vcard__body"><span class="vcard__n">01<small>/03</small></span><h3>Celulares</h3><p class="vtext__tag">Tu mundo entero, en la palma de tu mano.</p><p>Teléfonos celulares para trabajar, crear y no quedarte fuera de nada. Elige el tuyo y págalo a tu ritmo.</p><ul class="chips chips--sm"><li>Enganche + hasta 24 meses</li><li>Solo INE</li></ul><a class="btn btn--oro" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, quiero mi celular a crédito. Tengo mi INE." target="_blank" rel="noopener"><span>Quiero mi celular</span></a></div>
+    </article>
+    <article class="vcard" data-reveal="up">
+      <div class="vcard__img"><div class="fallback" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1"/></svg></div><img src="https://images.unsplash.com/photo-1601944177325-f8867652837f?auto=format&fit=crop&w=900&q=75" alt="Televisión de pantalla plana encendida sobre un mueble de madera" width="900" height="1125" loading="lazy" decoding="async" onerror="imgFail(this)"></div>
+      <div class="vcard__body"><span class="vcard__n">02<small>/03</small></span><h3>Pantallas de 55″</h3><p class="vtext__tag">Tu sala, convertida en cine.</p><p>Televisiones de 55 pulgadas para vivir cada partido, serie y película como se merece. Estrénala con un plan a tu medida.</p><ul class="chips chips--sm"><li>Enganche + hasta 24 meses</li><li>Solo INE</li></ul><a class="btn btn--oro" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, quiero mi pantalla de 55 pulgadas a crédito. Tengo mi INE." target="_blank" rel="noopener"><span>Quiero mi pantalla</span></a></div>
+    </article>
+    <article class="vcard" data-reveal="up">
+      <div class="vcard__img"><div class="fallback" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1"/></svg></div><img src="https://images.unsplash.com/photo-1565300480288-deb407e6ae15?auto=format&fit=crop&w=900&q=75" data-alt="https://images.unsplash.com/photo-1762715085527-6871a5efe95c?auto=format&fit=crop&w=900&q=75" alt="Scooters eléctricos estacionados junto a la calle" width="900" height="1125" loading="lazy" decoding="async" onerror="imgFail(this)"></div>
+      <div class="vcard__body"><span class="vcard__n">03<small>/03</small></span><h3>Scooter eléctrico</h3><p class="vtext__tag">Muévete por la ciudad sin gastar en gasolina.</p><p>Scooter eléctrico para tus trayectos de todos los días: ágil, moderno y sin gasolina. Con crédito, sin tarjeta.</p><ul class="chips chips--sm"><li>Enganche + hasta 24 meses</li><li>Solo INE</li></ul><a class="btn btn--oro" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, quiero mi scooter eléctrico a crédito. Tengo mi INE." target="_blank" rel="noopener"><span>Quiero mi scooter</span></a></div>
+    </article>
+  </div>
+
+  <div class="container bobeda__foot" data-reveal="up">
+    <a class="btn btn--ghost" href="https://wa.me/c/5212221071555" target="_blank" rel="noopener"><span>Ver catálogo completo en WhatsApp</span></a>
+    <p class="note">Imágenes ilustrativas. Modelos y disponibilidad sujetos a catálogo.</p>
+  </div>
+</section>
+
+<!-- ============ S5 · EL MOMENTO · IMAGEN QUE SE ABRE ============ -->
+<section class="momento" id="momento" aria-labelledby="t-momento" data-momento>
+  <div class="momento__stage">
+    <div class="momento__pre" aria-hidden="true">
+      <i class="hud hud--tl"></i><i class="hud hud--tr"></i><i class="hud hud--bl"></i><i class="hud hud--br"></i>
+      <p>Estrenar se siente así.</p>
+    </div>
+    <div class="momento__mask">
+      <div class="fallback fallback--big" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width=".5"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width=".5"/></svg></div>
+      <img class="momento__img" src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=2000&q=75" alt="Televisión encendida en una sala en penumbra mostrando aplicaciones de streaming" width="2000" height="1333" loading="lazy" decoding="async" onerror="this.style.display='none'">
+      <div class="momento__shade"></div>
+      <div class="momento__flash"></div>
+    </div>
+    <div class="momento__frame" aria-hidden="true"><i class="br br--tl"></i><i class="br br--tr"></i><i class="br br--bl"></i><i class="br br--br"></i></div>
+    <div class="momento__copy container">
+      <h2 id="t-momento">Tu próximo estreno está a un mensaje de distancia.</h2>
+      <p>Escríbenos, cuéntanos qué quieres y empezamos con tu INE.</p>
+      <a class="btn btn--oro btn--lg magnetic" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, quiero empezar hoy. Tengo mi INE listo." target="_blank" rel="noopener"><span>Quiero empezar hoy</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <ul class="chips chips--sm"><li>Solo INE</li><li>Hasta 24 meses</li><li>Todo México</li></ul>
+    </div>
+  </div>
+</section>
+
+<div class="hexdiv hexdiv--toLight" aria-hidden="true"></div>
+
+<!-- ============ S6 · CÓMO FUNCIONA · PAPIRO ============ -->
+<section class="como sec papiro" id="como" aria-labelledby="t-como">
+  <div class="container">
+    <header class="sec__head">
+      <p class="eyebrow" data-reveal="up">03 — Tu camino</p>
+      <h2 id="t-como" data-reveal="up" style="--d:1">De tu pantalla a tu mano, en <span class="oro">tres movimientos.</span></h2>
+    </header>
+    <div class="camino" id="camino" data-scrub="path">
+      <div class="camino__path" aria-hidden="true">
+        <svg viewBox="0 0 1200 320" fill="none"><path class="camino__bg" d="M0 170C200 40 330 300 600 170S1000 40 1200 170" stroke="rgba(163,124,34,.25)" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/><path class="camino__draw" id="caminoPath" pathLength="1" d="M0 170C200 40 330 300 600 170S1000 40 1200 170" stroke="url(#goldp)" stroke-width="3.5" stroke-linecap="round"/><defs><linearGradient id="goldp" x1="0" x2="1"><stop offset="0" stop-color="#A37C22"/><stop offset=".5" stop-color="#E3BE5A"/><stop offset="1" stop-color="#7A5A14"/></linearGradient></defs></svg>
+        <span class="orb" id="orb"></span>
+      </div>
+      <div class="camino__line" aria-hidden="true"><i></i></div>
+      <ol class="steps">
+        <li class="step tilt" data-tilt="8" data-reveal="up">
+          <span class="step__n" aria-hidden="true">01</span>
+          <span class="step__node" aria-hidden="true"></span>
+          <svg class="step__ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="5" width="22" height="38" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 38h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M18 16l4 4 8-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Elige tu equipo</h3>
+          <p>Explora el catálogo y dinos cuál te late: celular, pantalla de 55″ o scooter eléctrico.</p>
+          <span class="shine" aria-hidden="true"></span>
+        </li>
+        <li class="step tilt" data-tilt="8" data-reveal="up" style="--d:2">
+          <span class="step__n" aria-hidden="true">02</span>
+          <span class="step__node" aria-hidden="true"></span>
+          <svg class="step__ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="11" width="38" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="22" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 32c1-4 3-5 6-5s5 1 6 5M27 20h11M27 26h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3>Presenta tu INE</h3>
+          <p>Es el único requisito. Sin tarjeta de crédito y sin vueltas.</p>
+          <span class="shine" aria-hidden="true"></span>
+        </li>
+        <li class="step tilt" data-tilt="8" data-reveal="up" style="--d:4">
+          <span class="step__n" aria-hidden="true">03</span>
+          <span class="step__node" aria-hidden="true"></span>
+          <svg class="step__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 9v18l-15 9-15-9V14z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M17 24l5 5 9-10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Da tu enganche y estrena</h3>
+          <p>Defines tu enganche, eliges hasta 24 meses para pagar y empiezas a disfrutarlo.</p>
+          <span class="shine" aria-hidden="true"></span>
+        </li>
+      </ol>
+    </div>
+    <div class="center" data-reveal="up">
+      <a class="btn btn--oro btn--lg magnetic" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, empiezo ahora: quiero elegir mi equipo. Tengo mi INE." target="_blank" rel="noopener"><span>Empiezo ahora</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<div class="hexdiv hexdiv--toDark" aria-hidden="true"></div>
+
+<!-- ============ S7 · LA LLAVE · INE ============ -->
+<section class="llave sec" id="requisitos" aria-labelledby="t-llave" data-spot>
+  <div class="container llave__grid">
+    <div class="scene" id="scene" data-tilt="10" data-reveal="scale">
+      <div class="scene__float scene__float--b">
+        <div class="ccard ccard--off">
+          <span class="ccard__label">TARJETA DE CRÉDITO</span>
+          <i class="ccard__chip"></i>
+          <span class="ccard__num">•••• •••• •••• ••••</span>
+          <svg class="ccard__x" viewBox="0 0 300 180" preserveAspectRatio="none" aria-hidden="true"><path class="xline" pathLength="1" d="M10 170L290 10" stroke="#E0533D" stroke-width="5" stroke-linecap="round" fill="none"/></svg>
+        </div>
+        <span class="stamp" aria-hidden="true">NO NECESARIA</span>
+      </div>
+      <div class="scene__float scene__float--a">
+        <div class="ccard ccard--ine">
+          <span class="ccard__label">TU INE</span>
+          <svg class="ccard__hex" viewBox="0 0 40 46" aria-hidden="true"><polygon points="20,2 37,12 37,34 20,44 3,34 3,12" fill="none" stroke="#C9A13B" stroke-width="2"/><circle cx="20" cy="23" r="5" fill="#C9A13B"/></svg>
+          <span class="ccard__ghost"><i></i><i></i><i></i></span>
+          <svg class="ccard__ok" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26" fill="rgba(53,208,186,.12)" stroke="#35D0BA" stroke-width="2.5"/><path class="check" pathLength="1" d="M18 31l8 8 17-18" fill="none" stroke="#35D0BA" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+    </div>
+    <div class="llave__copy">
+      <p class="eyebrow" data-reveal="up">04 — Tu llave</p>
+      <h2 id="t-llave" data-reveal="up" style="--d:1">Un solo requisito: <span class="oro">tu INE.</span></h2>
+      <p class="lead" data-reveal="up" style="--d:2">Nada de tarjetas de crédito ni trámites eternos. Con tu identificación y tu enganche, ya estás dentro.</p>
+      <ul class="checks" id="checks">
+        <li data-reveal="left" style="--d:3"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="check" pathLength="1" d="M4 12.5l5 5L20 6.5" fill="none" stroke="#35D0BA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Tu INE vigente</li>
+        <li data-reveal="left" style="--d:4"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="check" pathLength="1" d="M4 12.5l5 5L20 6.5" fill="none" stroke="#35D0BA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Tu enganche</li>
+        <li class="no" data-reveal="left" style="--d:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="check" pathLength="1" d="M6 6l12 12M18 6L6 18" fill="none" stroke="#E0533D" stroke-width="2.6" stroke-linecap="round"/></svg>Tarjeta de crédito: no la necesitas</li>
+      </ul>
+      <div data-reveal="up" style="--d:6">
+        <a class="btn btn--oro btn--lg magnetic" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, ya tengo mi INE listo. ¡Vamos!" target="_blank" rel="noopener"><span>Tengo mi INE, ¡vamos!</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S8 · TU RITMO · SIMULADOR VISUAL ============ -->
+<section class="ritmo sec" id="ritmo" aria-labelledby="t-ritmo" data-spot>
+  <div class="container">
+    <header class="sec__head">
+      <p class="eyebrow" data-reveal="up">05 — Tu ritmo</p>
+      <h2 id="t-ritmo" data-reveal="up" style="--d:1">Tú decides <span class="oro">cuántos meses.</span></h2>
+      <p class="lead" data-reveal="up" style="--d:2">Mueve la barra: tienes hasta 24 meses para pagar. El monto exacto depende del equipo y de tu enganche; te lo calculamos por WhatsApp.</p>
+    </header>
+    <div class="sim glass" id="sim" data-reveal="scale">
+      <div class="sim__prod" role="radiogroup" aria-label="Elige tu equipo">
+        <button type="button" class="pchip on" role="radio" aria-checked="true" data-p="celular" data-name="celular">Celular</button>
+        <button type="button" class="pchip" role="radio" aria-checked="false" data-p="pantalla" data-name="pantalla de 55″">Pantalla 55″</button>
+        <button type="button" class="pchip" role="radio" aria-checked="false" data-p="scooter" data-name="scooter eléctrico">Scooter</button>
+      </div>
+      <div class="sim__read"><output class="sim__num oro" id="simNum" for="simRange">12</output><span class="sim__unit">meses</span></div>
+      <div class="sim__range"><label class="sr" for="simRange">Meses para pagar</label><input type="range" id="simRange" min="1" max="24" step="1" value="12"><div class="sim__scale" aria-hidden="true"><span>1</span><span>6</span><span>12</span><span>18</span><span>24</span></div></div>
+      <div class="hexgrid" id="hexgrid" aria-hidden="true"></div>
+      <p class="sim__txt" id="simTxt" aria-live="polite">Estás eligiendo hasta 12 meses para pagar tu celular.</p>
+      <a class="btn btn--oro btn--lg magnetic" id="simCta" href="https://wa.me/522221071555" target="_blank" rel="noopener"><span>Quiero mi plan a 12 meses</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S9 · BENTO · POR QUÉ OSIRIS ============ -->
+<section class="osiris sec" id="osiris" aria-labelledby="t-osiris">
+  <div class="container">
+    <header class="sec__head">
+      <p class="eyebrow" data-reveal="up">06 — Por qué Osiris</p>
+      <h2 id="t-osiris" class="triad" data-reveal="up" style="--d:1"><span class="oro t1">Calidad.</span> <span class="t2">Exclusividad.</span> <em class="t3">Tradición.</em></h2>
+    </header>
+    <div class="bento">
+      <article class="bt bt--a" data-reveal="scale" data-spot>
+        <svg class="bt__seal" viewBox="0 0 100 100" aria-hidden="true"><g class="spin"><circle cx="50" cy="50" r="46" fill="none" stroke="#C9A13B" stroke-width="1.5" stroke-dasharray="2 5"/><circle cx="50" cy="50" r="38" fill="none" stroke="#E3BE5A" stroke-width="3" stroke-dasharray="40 20"/></g><polygon points="50,24 72,37 72,63 50,76 28,63 28,37" fill="none" stroke="#C9A13B" stroke-width="2"/><path d="M34 50C42 40 58 40 66 50C58 60 42 60 34 50Z" fill="none" stroke="#E3BE5A" stroke-width="2"/><circle cx="50" cy="50" r="5" fill="#C9A13B"/></svg>
+        <div class="pilares">
+          <div class="pilar open"><button type="button" class="pilar__h" aria-expanded="true"><span class="pilar__k oro">Calidad</span><i></i></button><p>Elegimos con cuidado los equipos que ofrecemos.</p></div>
+          <div class="pilar"><button type="button" class="pilar__h" aria-expanded="false"><span class="pilar__k oro">Exclusividad</span><i></i></button><p>Un trato personal: te atendemos de tú a tú por WhatsApp.</p></div>
+          <div class="pilar"><button type="button" class="pilar__h" aria-expanded="false"><span class="pilar__k oro">Tradición</span><i></i></button><p>Osiris simboliza renacimiento y abundancia; el Ojo de Horus de nuestro escudo, protección.</p></div>
+        </div>
+      </article>
+      <article class="bt bt--b" data-reveal="scale" style="--d:1" data-spot>
+        <div class="radar" aria-hidden="true"><i></i><i></i><i></i><span class="sweep"></span><span class="rdot"></span></div>
+        <h3>Todo México</h3><p>Cobertura nacional</p>
+      </article>
+      <article class="bt bt--c" data-reveal="scale" style="--d:2" data-spot>
+        <div class="ring24" aria-hidden="true"><span>24</span></div>
+        <h3>24 hrs</h3><p><span class="pulse pulse--sm"></span>En línea las 24 horas</p>
+      </article>
+      <article class="bt bt--d" data-reveal="scale" style="--d:3" data-spot>
+        <div class="ghostcard" aria-hidden="true"><i class="ghostcard__chip"></i><span></span><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path class="strike" d="M4 56L96 4" stroke="#E0533D" stroke-width="3" stroke-linecap="round" fill="none"/></svg></div>
+        <h3>Sin tarjeta</h3><p>Tu INE y tu enganche</p>
+      </article>
+      <article class="bt bt--e" data-reveal="scale" style="--d:4" data-spot>
+        <div class="bar24" id="bar24" aria-hidden="true"></div>
+        <div class="bar24__t"><h3>Hasta <b class="oro" id="bar24n">24</b> meses</h3><p>Págalo a tu ritmo</p></div>
+      </article>
+      <article class="bt bt--f" data-reveal="scale" style="--d:5" data-spot>
+        <div class="chat" aria-label="Ejemplo de conversación por WhatsApp">
+          <div class="chat__bar"><span class="chat__av"></span><b>Osiris Store</b><small>Ejemplo de conversación</small></div>
+          <div class="chat__body">
+            <p class="bub bub--me b1">Hola, quiero un scooter eléctrico 🛵</p>
+            <p class="bub bub--them b2">¡Claro! Solo necesito tu INE para empezar 😊</p>
+            <p class="bub bub--me b3">¿Y la tarjeta de crédito?</p>
+            <p class="bub bub--them b4">No la necesitas ✔</p>
+            <p class="typing" aria-hidden="true"><i></i><i></i><i></i></p>
+          </div>
+        </div>
+        <a class="btn btn--wa btn--sm" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, tengo una duda. ¿Me pueden ayudar?" target="_blank" rel="noopener"><span>Chatear ahora</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="hexdiv hexdiv--toLight" aria-hidden="true"></div>
+
+<!-- ============ S10 · PREGUNTAS FRECUENTES · PAPIRO ============ -->
+<section class="faq sec papiro" id="faq" aria-labelledby="t-faq">
+  <div class="container faq__grid">
+    <div class="faq__head">
+      <p class="eyebrow" data-reveal="up">07 — Dudas</p>
+      <h2 id="t-faq" data-reveal="up" style="--d:1">Lo que todos preguntan antes de <span class="oro">estrenar.</span></h2>
+      <div class="faq__cta" data-reveal="up" style="--d:2">
+        <a class="btn btn--oro magnetic" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, tengo una duda sobre el crédito." target="_blank" rel="noopener"><span>Resolver mi duda por WhatsApp</span></a>
+      </div>
+    </div>
+    <div class="faq__list">
+      <details class="qa" data-reveal="up"><summary><span>¿Qué necesito para sacar mi crédito?</span><i aria-hidden="true"></i></summary><div class="qa__a"><p>Solo tu INE. Ese es el único requisito.</p></div></details>
+      <details class="qa" data-reveal="up" style="--d:1"><summary><span>¿Necesito tarjeta de crédito?</span><i aria-hidden="true"></i></summary><div class="qa__a"><p>No. Nuestro crédito es con enganche y sin tarjeta de crédito.</p></div></details>
+      <details class="qa" data-reveal="up" style="--d:2"><summary><span>¿En cuánto tiempo puedo pagar?</span><i aria-hidden="true"></i></summary><div class="qa__a"><p>Tienes hasta 24 meses para pagar.</p></div></details>
+      <details class="qa" data-reveal="up" style="--d:3"><summary><span>¿Atienden en toda la República?</span><i aria-hidden="true"></i></summary><div class="qa__a"><p>Sí, vendemos a nivel nacional.</p></div></details>
+      <details class="qa" data-reveal="up" style="--d:4"><summary><span>¿Qué productos manejan?</span><i aria-hidden="true"></i></summary><div class="qa__a"><p>Teléfonos celulares, televisiones de 55 pulgadas y scooters eléctricos. Mira más en nuestro <a href="https://wa.me/c/5212221071555" target="_blank" rel="noopener">catálogo de WhatsApp</a>.</p></div></details>
+      <details class="qa" data-reveal="up" style="--d:5"><summary><span>¿Cuánto es el enganche y cuánto pagaría?</span><i aria-hidden="true"></i></summary><div class="qa__a"><p>Depende del equipo que elijas. Escríbenos por WhatsApp y te armamos tu plan.</p></div></details>
+      <details class="qa" data-reveal="up" style="--d:6"><summary><span>¿Hasta qué hora me atienden?</span><i aria-hidden="true"></i></summary><div class="qa__a"><p>Estamos en línea las 24 horas.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<div class="hexdiv hexdiv--toDark" aria-hidden="true"></div>
+
+<!-- ============ S11 · CONTACTO · SOLICITA TU PLAN ============ -->
+<section class="contacto sec" id="contacto" aria-labelledby="t-contacto" data-spot>
+  <div class="container contacto__grid">
+    <div class="contacto__info">
+      <p class="eyebrow" data-reveal="up">08 — Tu turno</p>
+      <h2 id="t-contacto" data-reveal="up" style="--d:1">Cuéntanos qué quieres <span class="oro">estrenar.</span></h2>
+      <ul class="clist">
+        <li data-reveal="left" style="--d:2"><span class="ci"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 01-11.9 7L4 20l1.1-4A8 8 0 1120 12z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><div><small>WhatsApp</small><a href="https://wa.me/522221071555" data-wa="Hola Osiris Store, quiero información." target="_blank" rel="noopener">+52 222 107 1555</a></div></li>
+        <li data-reveal="left" style="--d:3"><span class="ci"><svg viewBox="0 0 24 24"><path d="M4 7h16l-1.5 11a2 2 0 01-2 1.7H7.5a2 2 0 01-2-1.7zM8 7a4 4 0 118 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><small>Catálogo en WhatsApp</small><a href="https://wa.me/c/5212221071555" target="_blank" rel="noopener">Ver todos los productos</a></div></li>
+        <li data-reveal="left" style="--d:4"><span class="ci"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><div><small>Facebook</small><span>Osiris Store</span></div></li>
+        <li data-reveal="left" style="--d:5"><span class="ci"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg></span><div><small>Instagram</small><span>Osiris Store</span></div></li>
+        <li data-reveal="left" style="--d:6"><span class="ci"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><div><small>Atención</small><span><span class="pulse pulse--sm"></span>En línea las 24 horas</span></div></li>
+      </ul>
+    </div>
+    <div class="contacto__form" data-reveal="right" style="--d:2">
+      <form class="form glass" id="form" novalidate aria-labelledby="t-form">
+        <h3 id="t-form" class="form__t">Solicita tu plan</h3>
+        <div class="field"><input id="f-nombre" name="nombre" type="text" placeholder=" " autocomplete="name" required><label for="f-nombre">Nombre</label><span class="err" data-err></span></div>
+        <div class="field field--sel"><label for="f-prod">¿Qué quieres estrenar?</label><select id="f-prod" name="producto" required><option value="" disabled selected>Elige una opción</option><option>Celular</option><option>Televisión de 55″</option><option>Scooter eléctrico</option><option>Aún no lo sé</option></select><span class="err" data-err></span></div>
+        <div class="field"><input id="f-ciudad" name="ciudad" type="text" placeholder=" " autocomplete="address-level1"><label for="f-ciudad">Estado o ciudad</label><span class="err" data-err></span></div>
+        <div class="field field--sel"><label for="f-plazo">¿En cuántos meses quieres pagar?</label><select id="f-plazo" name="plazo"><option>Hasta 6 meses</option><option>Hasta 12 meses</option><option>Hasta 18 meses</option><option>Hasta 24 meses</option><option selected>Aún no lo sé</option></select></div>
+        <div class="field"><textarea id="f-msg" name="mensaje" rows="3" placeholder=" "></textarea><label for="f-msg">Mensaje (opcional)</label></div>
+        <button class="btn btn--oro btn--lg btn--block" type="submit" id="send"><span>Enviar mi solicitud por WhatsApp</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <p class="wa-off" hidden>Por ahora el envío por WhatsApp no está disponible. Vuelve a intentarlo en unos minutos.</p>
+        <p class="note">Al enviar se abre WhatsApp con tu mensaje listo. No guardamos tus datos en esta página.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S12 · CIERRE ============ -->
+<section class="cierre" id="cierre" aria-labelledby="t-cierre" data-scrub="pass">
+  <span class="cierre__word" aria-hidden="true">OSIRIS</span>
+  <div class="container cierre__in">
+    <svg class="cierre__seal" viewBox="0 0 100 100" aria-hidden="true"><g class="spin"><circle cx="50" cy="50" r="46" fill="none" stroke="#C9A13B" stroke-width="1.5" stroke-dasharray="2 5"/><circle cx="50" cy="50" r="38" fill="none" stroke="#E3BE5A" stroke-width="3" stroke-dasharray="40 20"/></g><polygon points="50,24 72,37 72,63 50,76 28,63 28,37" fill="none" stroke="#C9A13B" stroke-width="2"/><path d="M34 50C42 40 58 40 66 50C58 60 42 60 34 50Z" fill="none" stroke="#E3BE5A" stroke-width="2"/><circle cx="50" cy="50" r="5" fill="#C9A13B"/></svg>
+    <h2 id="t-cierre" data-reveal="up">Tu equipo nuevo ya te está esperando.</h2>
+    <p class="lead" data-reveal="up" style="--d:1">Un mensaje, tu INE y tu enganche. Lo demás lo hacemos juntos.</p>
+    <div class="cierre__btn" data-reveal="up" style="--d:2">
+      <span class="rings" aria-hidden="true"><i></i><i></i><i></i></span>
+      <a class="btn btn--oro btn--xl magnetic" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, sí, estoy listo: quiero abrir mi bóveda. Tengo mi INE." target="_blank" rel="noopener"><span>Sí, estoy listo: abrir mi bóveda</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="container foot__grid">
+    <div class="foot__brand">
+      <span class="foot__logo"><img src="assets/logo.png" alt="Osiris Store: Calidad. Exclusividad. Tradición." width="800" height="800" loading="lazy" decoding="async"></span>
+      <p class="foot__motto oro">Calidad. Exclusividad. Tradición.</p>
+    </div>
+    <nav class="foot__nav" aria-label="Pie de página">
+      <a href="#bobeda">Productos</a><a href="#como">Cómo funciona</a><a href="#requisitos">Requisitos</a><a href="#ritmo">Tu ritmo</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a>
+      <a href="https://wa.me/c/5212221071555" target="_blank" rel="noopener">Catálogo en WhatsApp</a>
+    </nav>
+    <div class="foot__info">
+      <p>Facebook · Instagram: Osiris Store</p>
+      <p>En línea las 24 horas · Todo México</p>
+    </div>
+  </div>
+  <p class="foot__copy container">© 2026 Osiris Store. Todos los derechos reservados.</p>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<div class="wa" id="waFloat">
+  <span class="wa__tip" id="waTip">¿Dudas? Escríbenos</span>
+  <a class="wa__btn" href="https://wa.me/522221071555" data-wa="Hola Osiris Store, tengo una duda." target="_blank" rel="noopener" aria-label="Escribir a Osiris Store por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 00-11 19.9L3 29l6.3-1.9A13 13 0 1016 3zm0 2.4a10.6 10.6 0 11-5.4 19.7l-.4-.2-3.7 1.1 1.1-3.6-.3-.4A10.6 10.6 0 0116 5.4zm-4 5.2c-.3 0-.7.1-1 .5-.4.4-1.300 1.300-1.300 3.100s1.300 3.600 1.500 3.800c.2.300 2.600 4.100 6.400 5.600 3.100 1.200 3.700 1 4.400.9.700-.1 2.200-.9 2.500-1.800.3-.9.300-1.600.2-1.800-.1-.2-.4-.3-.8-.5s-2.200-1.100-2.500-1.200c-.3-.1-.6-.2-.8.200-.2.400-.9 1.200-1.100 1.400-.2.200-.4.300-.7.100-.4-.2-1.500-.6-2.800-1.700-1-.9-1.700-2-1.900-2.400-.2-.4 0-.6.200-.8l.5-.6c.2-.2.200-.4.300-.6.100-.2 0-.4 0-.6l-1.100-2.700c-.3-.7-.6-.6-.8-.6z"/></svg>
+  </a>
+</div>
+
+<script>
+/* Si una imagen externa falla: prueba el respaldo y, si no, oculta la imagen para que quede la composición de fondo */
+function imgFail(i){
+  var a=i.getAttribute('data-alt');
+  if(a){
+    i.removeAttribute('data-alt');
+    i.src=a;
+  } else {
+    i.style.display='none';
+  }
+}
+</script>
+</body>
+</html>
